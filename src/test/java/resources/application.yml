@@ -1,0 +1,21 @@
+# src/main/resources/application.yml
+
+  h2:
+    console:
+      enabled: true
+  datasource:
+    url: jdbc:h2:mem:testdb;NON_KEYWORDS=user;
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: password
+
+  jpa:
+    hibernate:
+      ddl-auto: update # (1)
+    show-sql: true # (2)
+    properties:
+      hibernate:
+        format_sql: true # (3)
+
+server:
+  port: 8080 # 애플리케이션 서버 포트 설정
